@@ -1,14 +1,17 @@
 from abc import ABC, abstractmethod
 
-class EscapePuzzle(ABC):
-    def __init__(self, puzzle_name, answer):
+class EscapePuzzle(ABC): #This is the parent class for all of the puzzles
+    def __init__(self, puzzle_name, answer): #constructor
         self.puzzle_name = puzzle_name
         self.__answer = str(answer)
-        self.__solved = False
+        self.__solved = False 
         self.__attempts = 0
+
+
 
     def get_status(self):   
         return self.__solved
+    
     def get_attempts(self): 
         return self.__attempts
     def is_correct(self, user_answer):
