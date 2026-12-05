@@ -1,6 +1,6 @@
 from escape_puzzle import EscapePuzzle
 
-class LogicPuzzle(EscapePuzzle):
+class LogicPuzzle(EscapePuzzle):#Child class
     def __init__(self):
         super().__init__("Logic console", 15)
 
