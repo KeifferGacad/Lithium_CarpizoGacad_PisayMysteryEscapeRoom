@@ -3,7 +3,7 @@ from cipher_puzzle import CipherPuzzle
 
 def main():
     while True:
-        print("=============================" 
+        print("\n=============================" 
         "\nPISAY MYSTERY ESCAPE ROOM"
         "\n====================================" 
         "\n1. View Puzzle Progress" 
