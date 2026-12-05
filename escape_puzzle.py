@@ -32,5 +32,5 @@ class EscapePuzzle(ABC):
         pass
 
     @abstractmethod
-    def check_answer(self, answer):
+    def check_answer(self, user_answer):
         pass

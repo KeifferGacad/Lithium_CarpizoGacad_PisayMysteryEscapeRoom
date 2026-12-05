@@ -16,7 +16,8 @@ class CipherPuzzle(EscapePuzzle):
         if self.get_status() or self.is_locked_out():
             return False
         
-        answer = user_answer.strip().upper()
+        user_answer = user_answer.strip().upper()
+        
         if self.is_correct(user_answer):
             self.mark_solved()
             return True
