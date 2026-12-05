@@ -13,7 +13,12 @@ class CodeVault (EscapePuzzle):
         "\nEnter the final four-digit code.")
 
     def check_answer(self, user_answer):
-        if self.get_status() or self.is_locked_out():
+        if self.get_status() is correct:
+            self.mark_solved()
+            return True
+        
+        else:
+            self.record_attempt()
             return False
         
         user_answer = user_answer.strip()
@@ -23,11 +28,10 @@ class CodeVault (EscapePuzzle):
             self.record_attempt()
             return False
         
-        if user_answer == self.is_correct(user_answer):
+        if self.is_correct(user_answer):
             self.mark_solved()
-            print("Congratulations! You've unlocked the vault and completed the escape room!")
             return True
+        
         else:
             self.record_attempt()
-            print("Incorrect code. Please try again.")
             return False
