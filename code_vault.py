@@ -23,7 +23,7 @@ class CodeVault (EscapePuzzle):
             self.record_attempt()
             return False
         
-        if user_answer == self.is_correct(user_answer):
+        if self.is_correct(user_answer):
             self.mark_solved()
             print("Congratulations! You've unlocked the vault and completed the escape room!")
             return True
