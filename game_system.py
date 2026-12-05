@@ -93,7 +93,8 @@ def solve_current_puzzle(): # This function allows the player to solve the curre
         if next_puzzle is None:
             print(f"\nCongratulations! You've solved the {current_puzzle.puzzle_name}!")
             print("=============================")
-            print("All puzzles have been solved!")
+            print("ESCAPE SUCCESSFUL!")
+            print("You have unlocked the laboratory")
             print("=============================")
         else:
             print("\nThe next puzzle is available.")
