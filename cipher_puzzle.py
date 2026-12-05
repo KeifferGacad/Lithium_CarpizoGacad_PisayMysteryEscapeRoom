@@ -1,6 +1,6 @@
 from escape_puzzle import EscapePuzzle
 
-class CipherPuzzle(EscapePuzzle):
+class CipherPuzzle(EscapePuzzle): #Child class
     def __init__(self):
         super().__init__("Cipher Puzzle", "PISAY")
 
