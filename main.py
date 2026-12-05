@@ -1,7 +1,7 @@
 from game_system import view_attempts, solve_current_puzzle, view_progress
 from cipher_puzzle import CipherPuzzle
 
-def main():
+def main(): # This function runs the main game loop and allows the player to choose between viewing progress, solving the current puzzle, viewing incorrect attempts, or exiting the game.
     while True:
         print("\n=============================" 
         "\nPISAY MYSTERY ESCAPE ROOM"

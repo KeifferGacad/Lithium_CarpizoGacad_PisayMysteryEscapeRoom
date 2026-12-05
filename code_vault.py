@@ -1,6 +1,6 @@
 from escape_puzzle import EscapePuzzle
 
-class CodeVault (EscapePuzzle):
+class CodeVault (EscapePuzzle): #This is a child class that inherits from the Escape Puzzle class. It is the final puzzle in the game.
     def __init__(self):
         super().__init__("Final Security Lock", 5152)
 
@@ -13,25 +13,21 @@ class CodeVault (EscapePuzzle):
         "\nEnter the final four-digit code.")
 
     def check_answer(self, user_answer):
-        if self.get_status() is correct:
+        if self.get_status() == True:
             self.mark_solved()
             return True
-        
-        else:
-            self.record_attempt()
-            return False
-        
+
         user_answer = user_answer.strip()
 
         if len(user_answer) != 4 or not user_answer.isdigit():
             print("Invalid input. Enter a four digit code.")
             self.record_attempt()
             return False
-        
+
         if self.is_correct(user_answer):
             self.mark_solved()
             return True
-        
+
         else:
             self.record_attempt()
             return False

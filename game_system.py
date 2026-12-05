@@ -11,7 +11,7 @@ final_vault = CodeVault()
 escape_puzzles = [cipher_terminal, logic_console, final_vault]
 
 
-def run_puzzle(puzzle):
+def run_puzzle(puzzle): # This function runs the puzzle and checks the answer
     puzzle.display_puzzle()
     user_answer = input("Enter your answer: ")
 
@@ -33,7 +33,7 @@ def run_puzzle(puzzle):
 
     return result
    
-def get_current_puzzle ():
+def get_current_puzzle (): # This function returns the current puzzle that is not slolved yet
 
 
     for puzzle in escape_puzzles:
@@ -42,7 +42,7 @@ def get_current_puzzle ():
     return None
 
 
-def view_progress():
+def view_progress(): # This function displays the progress of the player in solving the puzzles
     print("\n===== PUZZLE PROGRESS =====")
     found_current = False
     number = 1
@@ -62,7 +62,7 @@ def view_progress():
     number += 1
 
 
-def view_attempts():
+def view_attempts(): # This function displays the number of incorrect attempts for each puzzle and the total amount of incorrect attempts
     print("\n===== INCORRECT ATTEMPTS =====")
     total = 0
 
@@ -72,7 +72,7 @@ def view_attempts():
 
     print(f"Total incorrect attempts: {total}")
 
-def solve_current_puzzle():
+def solve_current_puzzle(): # This function allows the player to solve the current puzzle and checks if the answer is correct
     current_puzzle = get_current_puzzle()
 
     if current_puzzle is None:
@@ -93,7 +93,8 @@ def solve_current_puzzle():
         if next_puzzle is None:
             print(f"\nCongratulations! You've solved the {current_puzzle.puzzle_name}!")
             print("=============================")
-            print("All puzzles have been solved!")
+            print("ESCAPE SUCCESSFUL!")
+            print("You have unlocked the laboratory")
             print("=============================")
         else:
             print("\nThe next puzzle is available.")
