@@ -50,16 +50,18 @@ def view_progress(): # This function displays the progress of the player in solv
     for puzzle in escape_puzzles:
         if puzzle.get_status():
             status = "SOLVED"
-        elif puzzle.is_locked_out():
-            status = "SECURITY LOCKED"
+        elif found_current == False:
+            found_current = True
+            if puzzle.is_locked_out():
+                status = "SECURITY LOCKED"
+            else:
+                status = "AVAILABLE"
+
         else:
-            status = "AVAILABLE"
+            status = "LOCKED"
 
-    else:
-        status = "LOCKED"
-
-    print(f"{str(number)}. {puzzle.puzzle_name} - {status}")
-    number += 1
+        print(f"{str(number)}. {puzzle.puzzle_name} - {status}")
+        number += 1
 
 
 def view_attempts(): # This function displays the number of incorrect attempts for each puzzle and the total amount of incorrect attempts
