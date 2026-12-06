@@ -1,22 +1,21 @@
 # Lithium_CarpizoGacad_PisayMysteryEscapeRoom
 
-=====================================================================================================================================================================
-
+============================================================================================
 I. Explaination of the Project
-
+   
    - It is Friday afternoon at Philippine Science High School – Cordillera Administrative Region Campus, you and your partner are finishing a programming activity
      when the laboratory lights suddenly turn off. A mysterious message appears on the computer screen: “SYSTEM LOCKDOWN ACTIVATED! Solve
      the three challenges to unlock the laboratory!”. The laboratory door is locked, and the only way to escape is to solve three puzzles.
    - Your mission is to develop a Python program that allows players to complete these challenges:
-     
-     • Cipher Terminal – Decode an encrypted message.
-     • Logic Console – Solve a mathematical puzzle.
-     • Final Security Lock – Combine clues to unlock the laboratory exit.
+       
+     1. Cipher Terminal – Decode an encrypted message.
+     2. Logic Console – Solve a mathematical puzzle.
+     3. Final Security Lock – Combine clues to unlock the laboratory exit.
      
    - Players must complete the puzzles in the correct order. Each puzzle allows only three incorrect attempts. If the player reaches the maximum number of
      incorrect attempts, the puzzle becomes permanently locked for that game.
 
-=====================================================================================================================================================================
+============================================================================================
 
 II. Execution Instructions
  
@@ -37,16 +36,16 @@ II. Execution Instructions
   7. Choose 3 to view your incorrect attempts.
   8. Choose 4 to exit the game.
 
-=====================================================================================================================================================================
+============================================================================================
 
 III. Developer Contributions 
 
    1. Keiffer Gacad (Developer A)
-     - Coded Escape puzzle, Cipher puzzle, and Logic puzzle
-     - Made Feature-Puzzle-Classes Branch, Conflict-a branch, Demonstration Branch, and Rollback-Demonstration        Branch
-     - Documentation/screenshots of Pull requests and code reviews, rollback demonstration, and Screenshots of        successful program execution
+      - Coded Escape puzzle, Cipher puzzle, and Logic puzzle
+      - Made Feature-Puzzle-Classes Branch, Conflict-a branch, Demonstration Branch, and Rollback-Demonstration Branch
+      - Documentation/screenshots of Pull requests and code reviews, rollback demonstration, and Screenshots of successful program execution
       
-  2. Eunice Carpizo (Developer B)
+  3. Eunice Carpizo (Developer B)
      - Coded Game Vault, Game System, and Main menu
      - Made Conflict-b Branch and Feature-Escape-System Branch
      - Documentation/screenshots of Commits and branches, Pull requests and code reviews, Merge conflict
