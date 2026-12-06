@@ -1,5 +1,4 @@
 from game_system import view_attempts, solve_current_puzzle, view_progress
-from cipher_puzzle import CipherPuzzle
 
 def main(): # This function runs the main game loop and allows the player to choose between viewing progress, solving the current puzzle, viewing incorrect attempts, or exiting the game.
     while True:
@@ -15,7 +14,7 @@ def main(): # This function runs the main game loop and allows the player to cho
         choice = input("Enter your choice (1-4): ")
 
         if choice == "1":
-            view_progress()
+            view_progress()ss
         elif choice == "2":
             solve_current_puzzle()
         elif choice == "3":
