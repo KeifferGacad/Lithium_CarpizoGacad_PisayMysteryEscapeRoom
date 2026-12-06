@@ -56,7 +56,6 @@ def view_progress(): # This function displays the progress of the player in solv
                 status = "SECURITY LOCKED"
             else:
                 status = "AVAILABLE"
-                
         else:
             status = "LOCKED"
 
